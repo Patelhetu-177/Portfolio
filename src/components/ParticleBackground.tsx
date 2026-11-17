@@ -17,19 +17,16 @@ const FADE_DOWN =
 
 export function DoodleLayer() {
   return (
-    <div
-      className="pointer-events-none absolute inset-x-0 top-0 h-[115vh]"
-      style={{ WebkitMaskImage: FADE_DOWN, maskImage: FADE_DOWN }}
-    >
+    <div className="pointer-events-none absolute inset-0 h-full w-full">
       <div
-        className="h-full w-full bg-slate-500/[0.13] dark:bg-white/[0.085]"
+        className="h-full w-full bg-slate-600/[0.14] dark:bg-white/[0.09]"
         style={{
           WebkitMaskImage: DOODLE_MASK,
           maskImage: DOODLE_MASK,
-          WebkitMaskSize: "auto 115vh",
-          maskSize: "auto 115vh",
-          WebkitMaskRepeat: "repeat-x",
-          maskRepeat: "repeat-x",
+          WebkitMaskSize: "1600px auto",
+          maskSize: "1600px auto",
+          WebkitMaskRepeat: "repeat",
+          maskRepeat: "repeat",
           WebkitMaskPosition: "top center",
           maskPosition: "top center",
         }}

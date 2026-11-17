@@ -181,7 +181,7 @@ export default function Hero() {
         </div>
 
         {/* ROW 2: Details Section at Bottom (Bio, Socials & Slow Moving Single-Line Highlights) */}
-        <div className="p-6 sm:p-7 rounded-3xl bg-slate-100/60 dark:bg-white/[0.05] border border-slate-200 dark:border-white/[0.08] shadow-sm shadow-slate-200/60 dark:shadow-black/30 backdrop-blur-md space-y-6">
+        <div className="pt-4 sm:pt-6 space-y-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
             {/* Detailed Bio */}
             <div className="lg:col-span-8 space-y-2">
@@ -203,7 +203,7 @@ export default function Hero() {
                   href={PERSONAL_INFO.socials.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/80 dark:bg-white/[0.05] text-slate-800 dark:text-zinc-200 hover:text-blue-500 text-xs font-medium transition-colors"
+                  className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-200/60 hover:bg-slate-200 dark:bg-white/[0.06] dark:hover:bg-white/[0.12] text-slate-800 dark:text-zinc-200 hover:text-blue-500 text-xs font-medium transition-colors"
                 >
                   <Github className="w-3.5 h-3.5" />
                   <span>GitHub</span>
@@ -212,7 +212,7 @@ export default function Hero() {
                   href={PERSONAL_INFO.socials.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/80 dark:bg-white/[0.05] text-slate-800 dark:text-zinc-200 hover:text-[#0077b5] text-xs font-medium transition-colors"
+                  className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-200/60 hover:bg-slate-200 dark:bg-white/[0.06] dark:hover:bg-white/[0.12] text-slate-800 dark:text-zinc-200 hover:text-[#0077b5] text-xs font-medium transition-colors"
                 >
                   <Linkedin className="w-3.5 h-3.5" />
                   <span>LinkedIn</span>
@@ -221,7 +221,7 @@ export default function Hero() {
                   href={PERSONAL_INFO.socials.leetcode}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/80 dark:bg-white/[0.05] text-slate-800 dark:text-zinc-200 hover:text-amber-500 text-xs font-medium transition-colors"
+                  className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-200/60 hover:bg-slate-200 dark:bg-white/[0.06] dark:hover:bg-white/[0.12] text-slate-800 dark:text-zinc-200 hover:text-amber-500 text-xs font-medium transition-colors"
                 >
                   <Flame className="w-3.5 h-3.5 text-amber-500" />
                   <span>LeetCode (1572)</span>
@@ -230,7 +230,7 @@ export default function Hero() {
                   href={PERSONAL_INFO.socials.codechef}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/80 dark:bg-white/[0.05] text-slate-800 dark:text-zinc-200 hover:text-amber-600 text-xs font-medium transition-colors"
+                  className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-200/60 hover:bg-slate-200 dark:bg-white/[0.06] dark:hover:bg-white/[0.12] text-slate-800 dark:text-zinc-200 hover:text-amber-600 text-xs font-medium transition-colors"
                 >
                   <Code2 className="w-3.5 h-3.5 text-amber-600" />
                   <span>CodeChef (3★)</span>
@@ -240,7 +240,7 @@ export default function Hero() {
                     href={PERSONAL_INFO.socials.instagram}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/80 dark:bg-white/[0.05] text-slate-800 dark:text-zinc-200 hover:text-pink-500 text-xs font-medium transition-colors"
+                    className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-200/60 hover:bg-slate-200 dark:bg-white/[0.06] dark:hover:bg-white/[0.12] text-slate-800 dark:text-zinc-200 hover:text-pink-500 text-xs font-medium transition-colors"
                   >
                     <Instagram className="w-3.5 h-3.5 text-pink-500" />
                     <span>Instagram</span>

@@ -141,3 +141,28 @@ h6 {
 .animate-scroll:hover {
   animation-play-state: paused;
 }
+
+/* Meadow Flower & Grass Swaying Animations */
+@keyframes sway {
+  0% {
+    transform: rotate(-1.6deg);
+  }
+  100% {
+    transform: rotate(1.6deg);
+  }
+}
+
+.sway {
+  animation: 5s ease-in-out infinite alternate sway;
+}
+
+.garden {
+  width: 100%;
+  min-width: 47.5rem;
+  height: clamp(140px, 20vw, 320px);
+  display: block;
+}
+
+.dark .garden {
+  filter: brightness(0.82) saturate(0.88);
+}

@@ -1,8 +1,8 @@
 "use client";
 
 import React from "react";
-import { PERSONAL_INFO } from "@/data/portfolioData";
 import { ArrowUp } from "lucide-react";
+import GardenMeadow from "@/components/ui/GardenMeadow";
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -10,12 +10,15 @@ export default function Footer() {
   };
 
   return (
-    <footer className="relative border-t border-slate-200/90 dark:border-zinc-800/80 bg-white/80 dark:bg-[#09090b]/80 backdrop-blur-md py-12">
+    <footer className="relative bg-transparent pt-12 pb-0 overflow-hidden">
       <div className="w-full max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-16">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-          {/* Logo & Info */}
+        <div className="flex flex-col md:flex-row items-center justify-between gap-6 pb-6">
+          {/* Logo & Tagline */}
           <div className="flex flex-col items-center md:items-start text-center md:text-left">
-            <a href="#" className="font-black text-xl tracking-tight text-slate-900 dark:text-white">
+            <a
+              href="#"
+              className="font-black text-xl tracking-tight text-slate-900 dark:text-white"
+            >
               Hetu<span className="text-sky-500">Patel</span>
             </a>
             <p className="text-xs text-slate-500 dark:text-zinc-400 mt-1">
@@ -23,7 +26,7 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Quick Nav */}
+          {/* Quick Nav Links */}
           <div className="flex flex-wrap justify-center gap-6 text-xs font-semibold text-slate-600 dark:text-zinc-400">
             <a href="#about" className="hover:text-sky-500 transition-colors">
               About
@@ -48,7 +51,7 @@ export default function Footer() {
             </a>
           </div>
 
-          {/* Back to top button */}
+          {/* Back to top circular button */}
           <button
             onClick={scrollToTop}
             aria-label="Back to top"
@@ -57,8 +60,11 @@ export default function Footer() {
             <ArrowUp className="w-4 h-4" />
           </button>
         </div>
+      </div>
 
-        
+      {/* ── Animated Garden Meadow (Grass, Flowers & Sway Animation) ── */}
+      <div className="relative w-full mt-2 -mb-1 select-none pointer-events-none">
+        <GardenMeadow />
       </div>
     </footer>
   );
