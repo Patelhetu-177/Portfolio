@@ -77,9 +77,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/opengraph-image",
-        width: 1200,
-        height: 630,
-        alt: "Hetu Patel — Full-Stack Web Developer",
+        width: 1584,
+        height: 396,
+        alt: "Hetu Patel — Software Engineer",
       },
     ],
     locale: "en_US",
