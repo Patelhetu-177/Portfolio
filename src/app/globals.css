@@ -35,6 +35,14 @@
 
 html {
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
 }
 
 html:not(.dark) {
@@ -52,6 +60,13 @@ body {
   overflow-x: hidden;
   transition: background-color 0.25s ease, color 0.25s ease;
   font-family: var(--font-sans);
+  touch-action: pan-y;
+}
+
+/* Optimize hardware acceleration for fixed / animated elements */
+.navbar-floating {
+  transform: translateZ(0);
+  will-change: transform;
 }
 
 /* Hide Navbar when modal is open */
@@ -154,6 +169,8 @@ h6 {
 
 .sway {
   animation: 5s ease-in-out infinite alternate sway;
+  will-change: transform;
+  transform-box: fill-box;
 }
 
 .garden {
@@ -161,8 +178,21 @@ h6 {
   min-width: 47.5rem;
   height: clamp(140px, 20vw, 320px);
   display: block;
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 240px;
 }
 
 .dark .garden {
   filter: brightness(0.82) saturate(0.88);
+}
+
+/* Modern section content-visibility for ultra smooth 60/120fps scrolling */
+@media (prefers-reduced-motion: no-preference) {
+  #experience,
+  #projects,
+  #terminal,
+  #contact {
+    content-visibility: auto;
+    contain-intrinsic-size: 1px 750px;
+  }
 }

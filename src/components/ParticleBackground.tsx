@@ -2,15 +2,7 @@
 
 import React from "react";
 
-/**
- * Page background, in the style of the FirstBookIt site: a hand-drawn developer
- * doodle pattern (very faint, fading out toward the bottom) on a plain base colour.
- *
- * public/assets/bg-doodle.png is a black-ink-on-transparent image used as a MASK, so the
- * same file works in both modes: grey-blue lines in light mode, white lines in dark mode.
- *
- * DoodleLayer is the pattern on its own (transparent), so the loading screen can reuse it.
- */
+
 const DOODLE_MASK = "url('/assets/bg-doodle.png')";
 const FADE_DOWN =
   "linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0.9) 50%, rgba(0,0,0,0) 100%)";
